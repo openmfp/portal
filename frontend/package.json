@@ -30,7 +30,7 @@
     "@luigi-project/client": "^2.25.1",
     "@luigi-project/core": "^2.25.1",
     "@luigi-project/plugin-auth-oauth2": "^2.25.1",
-    "@openmfp/portal-ui-lib": "^0.198.8",
+    "@openmfp/portal-ui-lib": "^0.199.40",
     "jwt-decode": "^4.0.0",
     "rxjs": "^7.8.2",
     "tslib": "^2.8.1"
@@ -45,6 +45,9 @@
     "typescript": "~6.0.0"
   },
   "overrides": {
+    "nodemon": {
+      "minimatch": "11.0.10"
+    },
     "vite": "^8.3.3"
   }
 }
