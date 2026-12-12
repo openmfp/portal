@@ -4,7 +4,7 @@
   "description": "",
   "engines": {
     "node": "25.9.0",
-    "npm": "11.12.1"
+    "npm": "11.21.3"
   },
   "author": "",
   "license": "ISC",
