@@ -1,34 +1,35 @@
 # OpenMFP Portal
 
 ![Build Status](https://github.com/openmfp/portal/actions/workflows/pipeline.yaml/badge.svg)
-[![REUSE status](
-https://api.reuse.software/badge/github.com/openmfp/portal)](https://api.reuse.software/info/github.com/openmfp/portal)
+[![REUSE status](https://api.reuse.software/badge/github.com/openmfp/portal)](https://api.reuse.software/info/github.com/openmfp/portal)
 
-## Getting started
+## Getting started with the OpenMFP Portal: build it locally
 
-### Use the docker build locally
+This section explains how to build the OpenMFP Portal from the openmfp/portal repository on your local machine.
 
-Build the Docker image with:
+### Build the OpenMFP Portal Docker image locally
+
+To build the OpenMFP Portal Docker image locally, build it with the tag `openmfp-portal`:
+
 ```bash
 docker build -t openmfp-portal .
 ```
 
-## Requirements
+## Requirements for building and running the OpenMFP Portal (Node.js and npm)
 
-The portal requires a installation of node.js and npm.
-Checkout the [package.json](package.json) for the required node version and dependencies.
+The OpenMFP Portal requires an installation of Node.js and npm.
+Check the [package.json](package.json) in the openmfp/portal repository for the required Node.js version and the dependencies of the OpenMFP Portal.
 
-## Contributing
+## Contributing to the OpenMFP Portal
 
-Please refer to the [CONTRIBUTING.md](CONTRIBUTING.md) file in this repository for instructions on how to contribute to openMFP.
+Please refer to the [CONTRIBUTING.md](CONTRIBUTING.md) file in the openmfp/portal repository for instructions on how to contribute to openMFP.
 
-## Code of Conduct
+## Code of Conduct for contributing to the OpenMFP Portal
 
-Please refer to the [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) file in this repository for information on the expected Code of Conduct for contributing to openMFP.
+Please refer to the [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) file in the openmfp/portal repository for information on the expected Code of Conduct for contributing to openMFP.
 
-## Licensing
+## Licensing and copyright of the OpenMFP Portal
 
-Copyright 2025 SAP SE or an SAP affiliate company and openMFP contributors. Please see our [LICENSE](LICENSE) for copyright and license information. Detailed information including third-party components and their licensing/copyright information is available [via the REUSE tool](https://api.reuse.software/info/github.com/openmfp/portal).
-
+Copyright 2025 SAP SE or an SAP affiliate company and openMFP contributors. Please see the [LICENSE](LICENSE) of the openmfp/portal repository for copyright and license information. Detailed information, including third-party components of the OpenMFP Portal and their licensing and copyright information, is available [via the REUSE tool](https://api.reuse.software/info/github.com/openmfp/portal).
 
 <p align="center"><img alt="Bundesministerium für Wirtschaft und Energie (BMWE)-EU funding logo" src="https://apeirora.eu/assets/img/BMWK-EU.png" width="400"/></p>
