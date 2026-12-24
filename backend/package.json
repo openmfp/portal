@@ -87,7 +87,7 @@
   },
   "type": "module",
   "overrides": {
-    "glob": "15.0.3",
+    "glob": "15.0.5",
     "multer": "2.5.0"
   }
 }
