@@ -18,7 +18,7 @@ permissions:
 
 jobs:
   pipe:
-    uses: openmfp/gha/.github/workflows/pipeline-node-app.yml@f27b6157142c2de83d7d6adaad0346ac03ad70cb # main
+    uses: openmfp/gha/.github/workflows/pipeline-node-app.yml@c28efe62628585193962ba30ff9037e5043e4ae8 # main
     with:
       node_version: '24'
       imageTagName: ghcr.io/openmfp/portal
