@@ -46,7 +46,7 @@
   },
   "overrides": {
     "nodemon": {
-      "minimatch": "11.0.19"
+      "minimatch": "11.0.21"
     },
     "vite": "^8.3.3"
   }
