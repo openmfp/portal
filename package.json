@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "",
   "engines": {
-    "node": "25.9.0",
+    "node": "26.15.1",
     "npm": "12.2.3"
   },
   "author": "",
